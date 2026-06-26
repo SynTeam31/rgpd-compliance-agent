@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { Shield, LayoutDashboard, Search, FileSpreadsheet, Settings, CreditCard, ArrowLeft, Menu, X, Key, LogOut, User, Sparkles } from 'lucide-react';
+import { Shield, LayoutDashboard, Search, FileSpreadsheet, Settings, CreditCard, ArrowLeft, Menu, X, Key, LogOut, User, Sparkles, CheckCircle2 } from 'lucide-react';
 import { supabase, isSupabaseConfigured } from '@/lib/supabase';
 
 interface SidebarLinkProps {
